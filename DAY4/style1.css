@@ -1,0 +1,25 @@
+/* ID selector */
+#one {
+    color: red;
+}
+
+#two {
+    color: blue;
+}
+
+/* class selector */
+.CSE {
+    color: darkgoldenrod;
+}
+
+.AI {
+    color: blueviolet;
+}
+
+.DS {
+    color: skyblue;
+}
+
+.ML {
+    color: black;
+}
